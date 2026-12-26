@@ -134,3 +134,5 @@ kate
 firefox
 noto-fonts
 networkmanager
+zram-generator
+firewalld
