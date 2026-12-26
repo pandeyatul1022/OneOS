@@ -1,0 +1,10 @@
+[Trigger]
+Operation = Install
+Operation = Upgrade
+Type = Package
+Target = filesystem
+
+[Action]
+Description = Setting OneOS name
+When = PostTransaction
+Exec = /usr/bin/sed -i -e 's/^NAME=.*/NAME="OneOS"/' -e 's/^PRETTY_NAME=.*/PRETTY_NAME="OneOS"/' /usr/lib/os-release
