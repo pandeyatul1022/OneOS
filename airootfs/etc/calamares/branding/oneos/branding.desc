@@ -123,10 +123,10 @@ navigation: widget
 strings:
     productName: "OneOS"
     shortProductName: "OneOS"
-    version: "1.7"
-    shortVersion: "1.7"
-    versionedName: "OneOS 1.7"
-    shortVersionedName: "OneOS 1.7"
+    version: "1.8"
+    shortVersion: "1.8"
+    versionedName: "OneOS 1.8"
+    shortVersionedName: "OneOS 1.8"
     bootloaderEntryName: "OneOS"
     productUrl:          https://calamares.io/
     supportUrl:          https://codeberg.org/Calamares/calamares/wiki

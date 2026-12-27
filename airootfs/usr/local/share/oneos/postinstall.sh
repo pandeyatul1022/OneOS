@@ -24,6 +24,8 @@ mkdir -p /etc/skel/.config
 cp /etc/xdg/ksplashrc /etc/skel/.config/ksplashrc
 pacman-key --init
 pacman-key --populate archlinux
+pacman -Rns --noconfirm calamares || true
+rm -rf /etc/calamares /usr/share/applications/oneos-install.desktop
 # bootloader
 sed -i 's/^GRUB_DISTRIBUTOR=.*/GRUB_DISTRIBUTOR="OneOS"/' /etc/default/grub
 grub-install --target=x86_64-efi --efi-directory=/boot/efi --bootloader-id=OneOS

@@ -1,0 +1,6 @@
+[Desktop Entry]
+Type=Application
+Name=Install OneOS
+Exec=sudo -E calamares
+Icon=calamares
+Categories=System;
