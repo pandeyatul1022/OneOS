@@ -1,4 +1,0 @@
-[Desktop Entry]
-Type=Application
-Name=OneOS Logo
-Exec=bash /usr/local/share/oneos/logo.sh

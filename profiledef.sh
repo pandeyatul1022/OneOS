@@ -5,7 +5,7 @@ iso_name="oneos"
 iso_label="ONEOS_$(date --date="@${SOURCE_DATE_EPOCH:-$(date +%s)}" +%Y%m)"
 iso_publisher="OneOS Project"
 iso_application="OneOS Live"
-iso_version="1.4"
+iso_version="1.5"
 install_dir="arch"
 bootmodes=('bios.syslinux'
            'uefi.systemd-boot')

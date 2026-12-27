@@ -1,0 +1,12 @@
+panels().forEach(function(p){p.widgets().forEach(function(w){
+  if(w.type=="org.kde.plasma.kickoff"){
+    w.currentConfigGroup=["General"];
+    w.writeConfig("icon","/usr/share/pixmaps/oneos-ring.png");
+    w.writeConfig("menuLabel","");
+  }
+})});
+desktops().forEach(function(d){
+  d.wallpaperPlugin="org.kde.image";
+  d.currentConfigGroup=["Wallpaper","org.kde.image","General"];
+  d.writeConfig("Image","file:///usr/share/wallpapers/oneos.png");
+});

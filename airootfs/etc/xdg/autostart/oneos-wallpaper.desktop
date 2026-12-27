@@ -1,4 +1,0 @@
-[Desktop Entry]
-Type=Application
-Name=OneOS Wallpaper
-Exec=sh -c "sleep 15; plasma-apply-wallpaperimage /usr/share/wallpapers/oneos.png"
