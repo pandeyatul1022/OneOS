@@ -8,6 +8,20 @@ and a graphical installer (Calamares). This is a learning project.
 - zram, firewalld enabled, SSH server off in the ISO
 - Installs to disk (UEFI)
 
+## Screenshots
+
+### Installer
+![OneOS installer](screenshots/oneos-installer.png)
+
+### Application menu
+![OneOS application menu](screenshots/oneos-menu.png)
+
+### Desktop
+![OneOS desktop](screenshots/oneos-desktop-screen.png)
+
+### Lock screen
+![OneOS lock screen](screenshots/oneos-lock-screen.png)
+
 ## Status
 Version 2.0. Tested only in VMware Workstation, not on real hardware.
 
