@@ -2,5 +2,5 @@
 Type=Application
 Name=Install OneOS
 Exec=sudo -E calamares
-Icon=calamares
+Icon=/usr/share/pixmaps/oneos-ring.png
 Categories=System;
