@@ -8,6 +8,7 @@ ALL_kver="/boot/vmlinuz-linux"
 PRESETS=('default')
 default_image="/boot/initramfs-linux.img"
 P
+sed -i '/^HOOKS=/ s/\(udev\|systemd\)/\1 plymouth/' /etc/mkinitcpio.conf
 mkinitcpio -P
 # live wali cheezein hatao
 userdel -r liveuser 2>/dev/null || true
@@ -28,5 +29,6 @@ pacman -Rns --noconfirm calamares || true
 rm -rf /etc/calamares /usr/share/applications/oneos-install.desktop
 # bootloader
 sed -i 's/^GRUB_DISTRIBUTOR=.*/GRUB_DISTRIBUTOR="OneOS"/' /etc/default/grub
+sed -i '/^GRUB_CMDLINE_LINUX_DEFAULT=/ s/"$/ splash"/' /etc/default/grub # quiet splash
 grub-install --target=x86_64-efi --efi-directory=/boot/efi --bootloader-id=OneOS
 grub-mkconfig -o /boot/grub/grub.cfg

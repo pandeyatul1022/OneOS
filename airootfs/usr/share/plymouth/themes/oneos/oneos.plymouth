@@ -1,0 +1,7 @@
+[Plymouth Theme]
+Name=OneOS
+ModuleName=script
+
+[script]
+ImageDir=/usr/share/plymouth/themes/oneos
+ScriptFile=/usr/share/plymouth/themes/oneos/oneos.script

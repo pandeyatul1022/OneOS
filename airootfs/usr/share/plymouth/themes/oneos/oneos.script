@@ -1,0 +1,6 @@
+Window.SetBackgroundTopColor(0.02, 0.09, 0.24);
+Window.SetBackgroundBottomColor(0.02, 0.09, 0.24);
+logo = Image("logo.png").Scale(160, 160);
+sprite = Sprite(logo);
+sprite.SetX(Window.GetWidth() / 2 - 80);
+sprite.SetY(Window.GetHeight() / 2 - 80);
